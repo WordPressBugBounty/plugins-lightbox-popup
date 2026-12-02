@@ -1563,6 +1563,12 @@ class wpdevart_lightbox_admin_menu {
 				'title'			=>	'WordPress Vertical Menu',
 				'description'	=>	'WordPress Vertical Menu is a handy tool for adding nice vertical menus. You can add icons for your website vertical menus using our plugin.'
 			),
+			'woo_wishlist' => array(
+				'image_url'		=>	wpdevart_lightbox_plugin_url . 'images/featured_plugins/wishlist-for-woocommerce.png',
+				'site_url'		=>	'https://wpdevart.com/woocommerce-wishlist-quick-view-plugin/',
+				'title'			=>	'WooCommerce Wishlist & Quick View',
+				'description'	=>	'This plugin is a great tool for any store. Its functionality allows site visitors to preview products in a quick view pop-up window and add them to their wishlist.'
+			),
 			'duplicate_page' => array(
 				'image_url'		=>	wpdevart_lightbox_plugin_url . 'images/featured_plugins/featured-duplicate.png',
 				'site_url'		=>	'https://wpdevart.com/wordpress-duplicate-page-plugin-easily-clone-posts-and-pages/',

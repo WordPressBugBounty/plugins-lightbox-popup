@@ -3,8 +3,8 @@ Contributors: wpdevart
 Donate link: https://wpdevart.com/wordpress-lightbox-plugin/
 Tags: lightbox, image lightbox, lightbox gallery, video lightbox, popup lightbox
 Requires at least: 3.4.0
-Tested up to: 6.9
-Stable tag: 2.1.9
+Tested up to: 7.1
+Stable tag: 2.2.0
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -552,6 +552,10 @@ No dear users, you need to pay only once for pro version.
 = 2.1.9 =
 
 * admin UI changes.
+
+= 2.2.0 =
+
+* There have been changes to the list of featured plugins.
 
 == Other Notes ==
 
