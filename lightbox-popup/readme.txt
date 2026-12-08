@@ -4,7 +4,7 @@ Donate link: https://wpdevart.com/wordpress-lightbox-plugin/
 Tags: lightbox, image lightbox, lightbox gallery, video lightbox, popup lightbox
 Requires at least: 3.4.0
 Tested up to: 7.1
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -78,6 +78,19 @@ You can upgrade the free version to [Pro Version](https://wpdevart.com/wordpress
 **If you found any bug or mistake in our plugin or have a question contact us at support@wpdevart.com, we will be happy to fix it.**
 
 https://www.youtube.com/watch?v=qzx8U0D4LuY
+
+### Our Plugins
+
+[WooCommerce Request a Quote Plugin](https://wordpress.org/plugins/wpdevart-request-a-quote-quote-to-order-for-woocommerce/)
+[WooCommerce Estimated Delivery Date Plugin](https://wordpress.org/plugins/wpdevart-estimated-delivery-date-for-woocommerce/)
+[WooCommerce Pre-Orders Plugin](https://wordpress.org/plugins/wpdevart-pre-orders-for-woocommerce/)
+[WooCommerce Wishlist Plugin](https://wordpress.org/plugins/wda-wishlist-and-quick-view-for-woocommerce/)
+[Duplicate & Repeat Orders for WooCommerce](https://wordpress.org/plugins/wpdevart-duplicate-repeat-orders-for-woocommerce/)
+[AI Schema & GEO for WooCommerce](https://wordpress.org/plugins/wda-ai-schema-geo-for-woocommerce/)
+[WordPress Booking Calendar Plugin](https://wordpress.org/plugins/booking-calendar/)
+[WordPress Countdown Plugin](https://wordpress.org/plugins/widget-countdown/)
+[WordPress Coming Soon Plugin](https://wordpress.org/plugins/coming-soon-page/)
+[WordPress Organization Chart Plugin](https://wordpress.org/plugins/organization-chart/)
 
 == Installation ==
 
@@ -556,6 +569,10 @@ No dear users, you need to pay only once for pro version.
 = 2.2.0 =
 
 * There have been changes to the list of featured plugins.
+
+= 2.2.1 =
+
+* Some minor changes have been made.
 
 == Other Notes ==
 
